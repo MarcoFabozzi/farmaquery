@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-11-30T05:54:22+00:00",
+  "generato_utc": "2026-12-01T12:14:48+00:00",
   "criterio": "Ricontrollo automatico per prossimita EU/AIC, hash e collegamenti. Non certifica autorizzazione, classificazione vigente o rimborsabilita.",
-  "totale_coppie": 128,
+  "totale_coppie": 130,
   "riepilogo": {
-    "COERENTE_NEL_TESTO_DA_REVISIONARE": 128,
+    "COERENTE_NEL_TESTO_DA_REVISIONARE": 130,
     "REVISIONE_PRIORITARIA": 0,
     "ANOMALIA_DOCUMENTALE": 0
   },
@@ -179,6 +179,14 @@
     "26A05910": {
       "totale": 4,
       "coerenti_nel_testo": 4
+    },
+    "26A06246": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06247": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
     }
   },
   "coppie": [
@@ -1843,6 +1851,32 @@
       "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/14/26A05910/sg",
       "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A05910&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-11-14&art.progressivo=0#art",
       "estratto_documentale": "a (PET/Alluminio/PE) - 28 bustine; EU/1/21/1544/006 A.I.C.: 049480066 In base 32: 1H60D2 - 132 mg - Granulato",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06246",
+      "data_pubblicazione_atto": "2026-11-30",
+      "presentazione_ue": "EU/1/26/2066/001",
+      "aic": "053337010",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06246&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-11-30&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2066/001 - A.I.C.: 053337010 in base 32: 6 mg - soluzione iniettab",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06247",
+      "data_pubblicazione_atto": "2026-11-30",
+      "presentazione_ue": "EU/1/26/2030/003",
+      "aic": "053106035",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06247&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-11-30&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2030/003 A.I.C.: 053106035 In base 32: 1LNPCM 100 unita'/mL - Soluzione",
       "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
       "conflitti_con_link_esistenti": []
     }
