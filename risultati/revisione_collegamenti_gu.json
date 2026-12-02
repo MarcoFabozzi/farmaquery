@@ -1,8 +1,8 @@
 {
-  "generato_utc": "2026-11-30T08:52:25+00:00",
-  "totale_evidenze": 128,
+  "generato_utc": "2026-12-02T04:21:56+00:00",
+  "totale_evidenze": 130,
   "riepilogo": {
-    "AIC_NON_NEL_DATABASE_PRINCIPALE": 1,
+    "AIC_NON_NEL_DATABASE_PRINCIPALE": 3,
     "CANDIDATO_NOME_EMA_DA_REVISIONARE": 118,
     "COLLEGAMENTO_GIA_DOCUMENTATO": 4,
     "NOME_EMA_AMBIGUO_DA_REVISIONARE": 5
@@ -2458,6 +2458,32 @@
           "principio_attivo": "berotralstat dihydrochloride"
         }
       ],
+      "avvertenza": "L abbinamento per nome non conferma la presentazione UE o lo stato regolatorio."
+    },
+    {
+      "atto_gu": "26A06246",
+      "data_pubblicazione": "2026-11-30",
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/sg",
+      "codice_presentazione_ue": "EU/1/26/2066/001",
+      "aic": "053337010",
+      "nome_aifa": null,
+      "principio_attivo_aifa": null,
+      "ema_documentato": null,
+      "stato_revisione": "AIC_NON_NEL_DATABASE_PRINCIPALE",
+      "candidati_ema_per_nome": [],
+      "avvertenza": "L abbinamento per nome non conferma la presentazione UE o lo stato regolatorio."
+    },
+    {
+      "atto_gu": "26A06247",
+      "data_pubblicazione": "2026-11-30",
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/sg",
+      "codice_presentazione_ue": "EU/1/26/2030/003",
+      "aic": "053106035",
+      "nome_aifa": null,
+      "principio_attivo_aifa": null,
+      "ema_documentato": null,
+      "stato_revisione": "AIC_NON_NEL_DATABASE_PRINCIPALE",
+      "candidati_ema_per_nome": [],
       "avvertenza": "L abbinamento per nome non conferma la presentazione UE o lo stato regolatorio."
     }
   ]
