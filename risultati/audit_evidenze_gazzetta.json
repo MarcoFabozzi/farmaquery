@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-12-01T12:14:48+00:00",
+  "generato_utc": "2026-12-02T11:20:20+00:00",
   "criterio": "Ricontrollo automatico per prossimita EU/AIC, hash e collegamenti. Non certifica autorizzazione, classificazione vigente o rimborsabilita.",
-  "totale_coppie": 130,
+  "totale_coppie": 136,
   "riepilogo": {
-    "COERENTE_NEL_TESTO_DA_REVISIONARE": 130,
+    "COERENTE_NEL_TESTO_DA_REVISIONARE": 136,
     "REVISIONE_PRIORITARIA": 0,
     "ANOMALIA_DOCUMENTALE": 0
   },
@@ -185,6 +185,22 @@
       "coerenti_nel_testo": 1
     },
     "26A06247": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06249": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06250": {
+      "totale": 2,
+      "coerenti_nel_testo": 2
+    },
+    "26A06251": {
+      "totale": 2,
+      "coerenti_nel_testo": 2
+    },
+    "26A06252": {
       "totale": 1,
       "coerenti_nel_testo": 1
     }
@@ -1877,6 +1893,84 @@
       "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/sg",
       "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06247&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-11-30&art.progressivo=0#art",
       "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2030/003 A.I.C.: 053106035 In base 32: 1LNPCM 100 unita'/mL - Soluzione",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06249",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/23/1762/002",
+      "aic": "050960020",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06249/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06249&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/23/1762/002 - A.I.C.: 050960020 in base 32: 1JM5NN - 420 mg - polvere per",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06250",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/24/1863/005",
+      "aic": "051529055",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06250/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06250&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/24/1863/005 AIC: 051529055 In base 32: 1K4KBZ - 45 mg - Soluzione i",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06250",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/24/1863/006",
+      "aic": "051529067",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06250/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06250&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "(90 mg/mL) - 1 penna preriempita; EU/1/24/1863/006 AIC: 051529067 In base 32: 1K4KCC - 90 mg - Soluzione i",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06251",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/21/1604/003",
+      "aic": "049878034",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06251/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06251&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "rafo 5.2). Confezioni autorizzate: EU/1/21/1604/003 A.I.C.: 049878034 In base 32: 1HL50L - 5 µg / 14,4 µg / 160 µ",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06251",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/21/1604/004",
+      "aic": "049878046",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06251/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06251&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "- 1 inalatore (120 erogazioni); EU/1/21/1604/004 A.I.C.: 049878046 In base 32: 1HL50Y - 5 µg / 14,4 µg / 160 µ",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06252",
+      "data_pubblicazione_atto": "2026-12-01",
+      "presentazione_ue": "EU/1/19/1404/012",
+      "aic": "048399125",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06252/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06252&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
+      "estratto_documentale": "ustrativo. Confezioni autorizzate: EU/1/19/1404/012 - A.I.C. n. 048399125 In base 32: 1G50SP - 1 mg/mL - Soluzione o",
       "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
       "conflitti_con_link_esistenti": []
     }
