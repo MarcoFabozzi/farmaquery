@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-12-02T11:20:20+00:00",
+  "generato_utc": "2026-12-03T13:51:42+00:00",
   "criterio": "Ricontrollo automatico per prossimita EU/AIC, hash e collegamenti. Non certifica autorizzazione, classificazione vigente o rimborsabilita.",
-  "totale_coppie": 136,
+  "totale_coppie": 152,
   "riepilogo": {
-    "COERENTE_NEL_TESTO_DA_REVISIONARE": 136,
+    "COERENTE_NEL_TESTO_DA_REVISIONARE": 152,
     "REVISIONE_PRIORITARIA": 0,
     "ANOMALIA_DOCUMENTALE": 0
   },
@@ -203,6 +203,22 @@
     "26A06252": {
       "totale": 1,
       "coerenti_nel_testo": 1
+    },
+    "26A06257": {
+      "totale": 4,
+      "coerenti_nel_testo": 4
+    },
+    "26A06258": {
+      "totale": 9,
+      "coerenti_nel_testo": 9
+    },
+    "26A06259": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06260": {
+      "totale": 2,
+      "coerenti_nel_testo": 2
     }
   },
   "coppie": [
@@ -1971,6 +1987,214 @@
       "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06252/sg",
       "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06252&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-01&art.progressivo=0#art",
       "estratto_documentale": "ustrativo. Confezioni autorizzate: EU/1/19/1404/012 - A.I.C. n. 048399125 In base 32: 1G50SP - 1 mg/mL - Soluzione o",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06257",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/16/1135/003",
+      "aic": "045092032",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06257/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06257&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "one orale. Confezioni autorizzate: EU/1/16/1135/003 A.I.C.: 045092032 In base 32: 1C0360 - 0,68 mg - Compressa oro",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06257",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/16/1135/004",
+      "aic": "045092044",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06257/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06257&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "PVC/OPA/alluminio) - 30 compresse; EU/1/16/1135/004 A.I.C.: 045092044 In base 32: 1C036D - 0,68 mg - Compressa oro",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06257",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/16/1135/005",
+      "aic": "045092057",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06257/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06257&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "PVC/OPA/alluminio) - 60 compresse; EU/1/16/1135/005 A.I.C.: 045092057 In base 32: 1C036T - 1,36 mg - Compressa oro",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06257",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/16/1135/006",
+      "aic": "045092069",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06257/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06257&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "PVC/OPA/alluminio) - 30 compresse; EU/1/16/1135/006 A.I.C.: 045092069 In base 32: 1C0375 - 1,36 mg - Compressa oro",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/013",
+      "aic": "049827138",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "enza cibo. Confezioni autorizzate: EU/1/21/1598/013 - A.I.C.: 049827138 in base 32: 1HJMB2 - 25 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/014",
+      "aic": "049827140",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 28 compresse; EU/1/21/1598/014 - A.I.C.: 049827140 in base 32: 1HJMB4 - 25 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/015",
+      "aic": "049827153",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 56 compresse; EU/1/21/1598/015 - A.I.C.: 049827153 in base 32: 1HJMBK - 25 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/016",
+      "aic": "049827165",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 98 compresse; EU/1/21/1598/016 - A.I.C.: 049827165 in base 32: 1HJMBX - 50 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/017",
+      "aic": "049827177",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 28 compresse; EU/1/21/1598/017 - A.I.C.: 049827177 in base 32: 1HJMC9 - 50 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/018",
+      "aic": "049827189",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 56 compresse; EU/1/21/1598/018 - A.I.C.: 049827189 in base 32: 1HJMCP - 50 mg - compressa ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/019",
+      "aic": "049827191",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 98 compresse; EU/1/21/1598/019 - A.I.C.: 049827191 in base 32: 1HJMCR - 100 mg - compressa",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/020",
+      "aic": "049827203",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 28 compresse; EU/1/21/1598/020 - A.I.C.: 049827203 in base 32: 1HJMD3 - 100 mg - compressa",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06258",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/21/1598/021",
+      "aic": "049827215",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06258/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06258&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "/PE/essicante/Alu) - 56 compresse; EU/1/21/1598/021 - A.I.C.: 049827215 in base 32: 1HJMDH - 100 mg - compressa",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06259",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/17/1225/003",
+      "aic": "045660038",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06259/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06259&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "tera dose. Confezioni autorizzate: EU/1/17/1225/003 A.I.C.: 045660038 in base 32: 1CKFW6 - 675 mg/150 mg/200 m",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06260",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/20/1498/004",
+      "aic": "049279045",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06260/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06260&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "rafo 5.2). Confezioni autorizzate: EU/1/20/1498/004 - A.I.C.: 049279045 in base 32: 1GZW25 - 5 µg / 14,4 µg / 160 µ",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06260",
+      "data_pubblicazione_atto": "2026-12-02",
+      "presentazione_ue": "EU/1/20/1498/005",
+      "aic": "049279058",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06260/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06260&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-02&art.progressivo=0#art",
+      "estratto_documentale": "- 1 inalatore (120 erogazioni); EU/1/20/1498/005 - A.I.C.: 049279058 in base 32: 1GZW2L - 5 µg / 14,4 µg / 160 µ",
       "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
       "conflitti_con_link_esistenti": []
     }
