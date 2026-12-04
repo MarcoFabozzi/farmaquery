@@ -1,0 +1,53 @@
+Estratto determina IP n. 705 del 13 novembre 2026
+Descrizione del medicinale da importare e attribuzione del numero
+di identificazione: al medicinale TAMIFLU 75  mg  hard  capsules,  10
+capsules  autorizzato  dall'European  Medicines  Agency   -   EMA   e
+identificato con n. EU/1/02/222/001, sono assegnati i  seguenti  dati
+identificativi nazionali.
+Importatore: GMM Farma S.r.l. con sede legale in via Lambretta  2
+- 20054 Segrate.
+Confezione: TAMIFLU 75 mg 10 capsule rigide in blister uso  orale
+- codice A.I.C.: 053387015 (in base 10) 1LX7S7 (in base 32).
+Forma farmaceutica: capsula rigida.
+Composizione: ciascuna capsula rigida contiene:
+principio attivo: 75 mg di oseltamivir;
+eccipienti: contenuto della  capsula:  amido  pregelatinizzato,
+talco, povidone,  croscarmellosa  sodica  e  sodio  stearil  fumarato
+involucro della capsula: gelatina, ossido  di  ferro  giallo  (E172),
+ossido di ferro rosso (E172), ossido di ferro nero (E172)  e  titanio
+diossido (E171) inchiostro della stampa: gommalacca  (E904),  titanio
+diossido (E171) e FD e C Blu 2 (indigotina E132).
+Classificazione ai fini della rimborsabilita'
+Confezione: TAMIFLU 75 mg 10 capsule rigide in blister uso  orale
+- codice A.I.C.: 053387015.
+Classe di rimborsabilita': C.
+Classificazione ai fini della fornitura
+Confezione: TAMIFLU 75 mg 10 capsule rigide in blister uso  orale
+- codice A.I.C.: 053387015.
+RR - medicinale soggetto a prescrizione medica.
+Stampati
+Le confezioni del medicinale importato  devono  essere  poste  in
+commercio con gli stampati conformi ai testi approvati  dall'EMA  con
+l'indicazione  nella  parte  di  pertinenza  nazionale  dei  dati  di
+identificazione di cui alla presente determina.
+In ottemperanza all'art. 80, commi 1 e 3, del decreto legislativo
+24 aprile 2006, n. 219 e successive modificazioni ed integrazioni  il
+foglio illustrativo e le etichette devono essere  redatti  in  lingua
+italiana e, limitatamente ai medicinali in commercio nella  Provincia
+di Bolzano, anche in lingua  tedesca.  Il  titolare  dell'A.I.C.  che
+intende avvalersi dell'uso complementare di lingue estere, deve darne
+preventiva  comunicazione  all'AIFA  e  tenere  a   disposizione   la
+traduzione giurata dei testi in lingua tedesca e/o  in  altra  lingua
+estera. In caso di inosservanza delle disposizioni sull'etichettatura
+e sul foglio illustrativo si applicano le sanzioni di cui all'art. 82
+del suddetto decreto legislativo.
+Farmacovigilanza e gestione delle segnalazioni
+di sospette reazioni avverse
+Il  titolare  dell'AIP  e'  tenuto  a  comunicare   al   titolare
+dell'A.I.C. del medicinale importato, l'avvenuto rilascio dell'AIP  e
+le eventuali segnalazioni di sospetta  reazione  avversa  di  cui  e'
+venuto a conoscenza, cosi' da consentire allo stesso di assolvere gli
+obblighi di farmacovigilanza.
+Decorrenza di efficacia della determina:  dal  giorno  successivo
+alla sua pubblicazione  nella  Gazzetta  Ufficiale  della  Repubblica
+italiana.

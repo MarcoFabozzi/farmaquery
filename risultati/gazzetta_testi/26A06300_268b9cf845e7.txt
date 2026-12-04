@@ -1,0 +1,54 @@
+Estratto determina IP n. 703 del 13 novembre 2026
+Descrizione del medicinale da importare e attribuzione del numero
+di identificazione: al medicinale  TRAVATAN  40  µG  /ML  EYE  DROPS,
+SOLUTION 1 BOTTLE autorizzato dall'European Medicines Agency - EMA  e
+identificato con n. EU/1/01/199/003, sono assegnati i  seguenti  dati
+identificativi nazionali.
+Importatore: GMM Farma S.r.l. con sede legale in via Lambretta  2
+20054 Segrate.
+Confezione: TRAVATAN 40 microgrammi/ml -  collirio,  soluzione  -
+uso oftalmico - flacone (ldpe) 2,5 ml (40 mcg/ml) - 1 flacone.
+Codice A.I.C.: 053369017 (in base 10) 1LWQ5T(in base 32).
+Forma farmaceutica: collirio, soluzione.
+Principio attivo: travoprost 40 microgrammi/mL.
+Eccipienti:  Polyquaternium-1,  olio  di  ricino  poliossidrilato
+idrogenato 40 (HCO-40), glicole  propilenico,  sodio  cloruro,  acido
+borico, mannitolo e acqua depurata. Per mantenere i  normali  livelli
+di acidita' (livelli di pH) si aggiungono piccole quantita' di  acido
+cloridrico o sodio idrossido.
+Classificazione ai fini della rimborsabilita'
+Confezione: TRAVATAN 40 microgrammi/ml -  collirio,  soluzione  -
+uso oftalmico - flacone (ldpe) 2,5 ml (40 mcg/ml) - 1 flacone.
+Codice A.I.C.: 053369017.
+Classe di rimborsabilita': Cnn.
+Classificazione ai fini della fornitura
+Confezione: TRAVATAN 40 microgrammi/ml -  collirio,  soluzione  -
+uso oftalmico - flacone (ldpe) 2,5 ml (40 mcg/ml) - 1 flacone.
+Codice A.I.C.: 053369017.
+RR - medicinale soggetto a prescrizione medica.
+Stampati
+Le confezioni del medicinale importato  devono  essere  poste  in
+commercio con gli stampati conformi ai testi approvati  dall'EMA  con
+l'indicazione  nella  parte  di  pertinenza  nazionale  dei  dati  di
+identificazione di cui alla presente determina.
+In ottemperanza all'art. 80, commi 1 e 3 del decreto  legislativo
+24 aprile 2006, n. 219 e successive modificazioni ed integrazioni  il
+foglio illustrativo e le etichette devono essere  redatti  in  lingua
+italiana e, limitatamente ai medicinali in commercio nella  Provincia
+di Bolzano, anche in lingua  tedesca.  Il  titolare  dell'A.I.C.  che
+intende avvalersi dell'uso complementare di lingue estere, deve darne
+preventiva  comunicazione  all'AIFA  e  tenere  a   disposizione   la
+traduzione giurata dei testi in lingua tedesca e/o  in  altra  lingua
+estera. In caso di inosservanza delle disposizioni sull'etichettatura
+e sul foglio illustrativo si applicano le sanzioni di cui all'art. 82
+del suddetto decreto legislativo.
+Farmacovigilanza e gestione delle segnalazioni di  sospette  reazioni
+avverse
+Il  titolare  dell'AIP  e'  tenuto  a  comunicare   al   titolare
+dell'A.I.C. del medicinale importato, l'avvenuto rilascio dell'AIP  e
+le eventuali segnalazioni di sospetta  reazione  avversa  di  cui  e'
+venuto a conoscenza, cosi' da consentire allo stesso di assolvere gli
+obblighi di farmacovigilanza.
+Decorrenza di efficacia della determina:  dal  giorno  successivo
+alla sua pubblicazione  nella  Gazzetta  Ufficiale  della  Repubblica
+italiana.
