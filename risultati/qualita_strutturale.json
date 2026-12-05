@@ -1,5 +1,5 @@
 {
-  "generato_utc": "2026-12-04T15:54:19+00:00",
+  "generato_utc": "2026-12-05T16:19:38+00:00",
   "stato": "OK",
   "controlli_bloccanti": [],
   "avvertenze": [
@@ -9,16 +9,16 @@
   "metriche": {
     "errori_foreign_key": 0,
     "conteggi": {
-      "acquisizioni": 59,
+      "acquisizioni": 60,
       "aifa_confezioni": 10641,
       "classi_snapshot": 4374,
       "cnn_elenco_storico": 1881,
       "ema_medicinali": 2365,
-      "ema_revisioni_snapshot": 2548,
+      "ema_revisioni_snapshot": 2555,
       "eventi_verificati": 4,
-      "gazzetta_atti": 105,
-      "gu_allegati": 66,
-      "gu_coppie_eu_aic": 189,
+      "gazzetta_atti": 110,
+      "gu_allegati": 71,
+      "gu_coppie_eu_aic": 196,
       "link_verificati": 10,
       "match_candidati": 10756
     },
@@ -47,7 +47,7 @@
   "fonti": {
     "ema": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-04T08:02:04+00:00"
+      "ultima_acquisizione_utc": "2026-12-05T08:01:26+00:00"
     },
     "aifa_anagrafica": {
       "stato": "OK",
@@ -55,15 +55,15 @@
     },
     "aifa_ah": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-04T09:17:59+00:00"
+      "ultima_acquisizione_utc": "2026-12-05T09:46:35+00:00"
     },
     "aifa_cnn": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-04T09:19:23+00:00"
+      "ultima_acquisizione_utc": "2026-12-05T09:48:24+00:00"
     },
     "gazzetta": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-04T08:42:55+00:00"
+      "ultima_acquisizione_utc": "2026-12-05T08:27:33+00:00"
     }
   },
   "nota": "Solo qualita strutturale e provenienza locale: non verifica la classe vigente."
