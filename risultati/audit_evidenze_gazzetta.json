@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-12-04T08:42:55+00:00",
+  "generato_utc": "2026-12-05T08:27:33+00:00",
   "criterio": "Ricontrollo automatico per prossimita EU/AIC, hash e collegamenti. Non certifica autorizzazione, classificazione vigente o rimborsabilita.",
-  "totale_coppie": 189,
+  "totale_coppie": 196,
   "riepilogo": {
-    "COERENTE_NEL_TESTO_DA_REVISIONARE": 189,
+    "COERENTE_NEL_TESTO_DA_REVISIONARE": 196,
     "REVISIONE_PRIORITARIA": 0,
     "ANOMALIA_DOCUMENTALE": 0
   },
@@ -235,6 +235,22 @@
     "26A06264": {
       "totale": 3,
       "coerenti_nel_testo": 3
+    },
+    "26A06268": {
+      "totale": 4,
+      "coerenti_nel_testo": 4
+    },
+    "26A06269": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06270": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06271": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
     }
   },
   "coppie": [
@@ -2692,6 +2708,97 @@
       "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06264/sg",
       "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06264&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-03&art.progressivo=0#art",
       "estratto_documentale": "r (PA/alu/PVC/alu) - 30 compresse; EU/1/26/2056/003 A.I.C.: 053342034 In base 32: 1LVVUL - 10 mg / 10 mg - Comp",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06268",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2063/001",
+      "aic": "053340016",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06268&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "possibile. Confezioni autorizzate: EU/1/26/2063/001 A.I.C.: 053340016 In base 32: 1LVTVJ - 200 mg - Compressa riv",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06268",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2063/002",
+      "aic": "053340028",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06268&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "7 x 1 compresse (dose unitaria); EU/1/26/2063/002 A.I.C.: 053340028 In base 32: 1LVTVW - 200 mg - Compressa riv",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06268",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2063/003",
+      "aic": "053340030",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06268&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "28 x 1 compresse (dose unitaria); EU/1/26/2063/003 A.I.C.: 053340030 In base 32:1LVTVY - 200 mg - Compressa rives",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06268",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2063/004",
+      "aic": "053340042",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06268&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "resse (dose unitaria) (multipack); EU/1/26/2063/004 A.I.C.: 053340042 In base 32: 1LVTWB - 200 mg - Compressa riv",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06269",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2061/001",
+      "aic": "053341018",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06269/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06269&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "ustrativo. Confezioni autorizzate: EU/1/26/2061/001 A.I.C.: 053341018 In base 32: 1LVUUU - 300 mg - soluzione ini",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06270",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2060/001",
+      "aic": "053343012",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06270/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06270&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2060/001 A.I.C.: 053343012 In base 32: 1LVWT4 - 13,7 mg/mL - Sospens",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06271",
+      "data_pubblicazione_atto": "2026-12-04",
+      "presentazione_ue": "EU/1/26/2058/001",
+      "aic": "053218018",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06271/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06271&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
+      "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2058/001 - A.I.C.: 053218018 in base 32: 1LS2R2 - 100 mg/ml - soluzion",
       "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
       "conflitti_con_link_esistenti": []
     }
