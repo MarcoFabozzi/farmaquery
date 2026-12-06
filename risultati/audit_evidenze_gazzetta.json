@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-12-05T08:27:33+00:00",
+  "generato_utc": "2026-12-06T13:57:21+00:00",
   "criterio": "Ricontrollo automatico per prossimita EU/AIC, hash e collegamenti. Non certifica autorizzazione, classificazione vigente o rimborsabilita.",
-  "totale_coppie": 196,
+  "totale_coppie": 203,
   "riepilogo": {
-    "COERENTE_NEL_TESTO_DA_REVISIONARE": 196,
+    "COERENTE_NEL_TESTO_DA_REVISIONARE": 203,
     "REVISIONE_PRIORITARIA": 0,
     "ANOMALIA_DOCUMENTALE": 0
   },
@@ -249,6 +249,14 @@
       "coerenti_nel_testo": 1
     },
     "26A06271": {
+      "totale": 1,
+      "coerenti_nel_testo": 1
+    },
+    "26A06272": {
+      "totale": 6,
+      "coerenti_nel_testo": 6
+    },
+    "26A06273": {
       "totale": 1,
       "coerenti_nel_testo": 1
     }
@@ -2799,6 +2807,97 @@
       "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06271/sg",
       "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06271&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-04&art.progressivo=0#art",
       "estratto_documentale": "grafo 6.6. Confezioni autorizzate: EU/1/26/2058/001 - A.I.C.: 053218018 in base 32: 1LS2R2 - 100 mg/ml - soluzion",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/001",
+      "aic": "053344014",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "ta intera. Confezioni autorizzate: EU/1/26/2055/001 - A.I.C.: 053344014 - in base 32: 1LVXSG - 10 mg compresse rive",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/002",
+      "aic": "053344026",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "er (PVC/PCTFE/alu) - 15 compresse; EU/1/26/2055/002 - A.I.C.: 053344026 - in base 32: 1LVXSU - 10 mg compresse rive",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/003",
+      "aic": "053344038",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "er (PVC/PCTFE/alu) - 30 compresse; EU/1/26/2055/003 - A.I.C.: 053344038 - in base 32: 1LVXT6 - 10 mg compresse rive",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/004",
+      "aic": "053344040",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "er (PVC/PCTFE/alu) - 90 compresse; EU/1/26/2055/004 - A.I.C.: 053344040 - in base 32: 1LVXT8 - 10 mg compresse ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/005",
+      "aic": "053344053",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "r (PA/alu/PVC/alu) - 15 compresse; EU/1/26/2055/005 - A.I.C.: 053344053 - in base 32: 1LVXTP - 10 mg compresse ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06272",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2055/006",
+      "aic": "053344065",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06272&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "r (PA/alu/PVC/alu) - 30 compresse; EU/1/26/2055/006 - A.I.C.: 053344065 - in base 32: 1LVXU1 - 10 mg compresse ri",
+      "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
+      "conflitti_con_link_esistenti": []
+    },
+    {
+      "atto": "26A06273",
+      "data_pubblicazione_atto": "2026-12-05",
+      "presentazione_ue": "EU/1/26/2062/001",
+      "aic": "053339014",
+      "esito_controllo_automatico": "COERENTE_NEL_TESTO_DA_REVISIONARE",
+      "motivi": [],
+      "fonte_ufficiale": "https://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06273/sg",
+      "url_allegato": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=26A06273&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-12-05&art.progressivo=0#art",
+      "estratto_documentale": "rantumate. Confezioni autorizzate: EU/1/26/2062/001 - A.I.C.: 053339014 in base 32: 1LVSW6 - 125 mg - compressa -",
       "stato_nel_database": "EVIDENZA_DOCUMENTALE_DA_REVISIONARE",
       "conflitti_con_link_esistenti": []
     }
