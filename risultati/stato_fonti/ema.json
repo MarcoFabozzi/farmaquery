@@ -1,8 +1,8 @@
 {
   "fonte": "ema",
   "esito": "OK",
-  "ultimo_successo_utc": "2026-12-13T13:35:54+00:00",
-  "precedente_successo_utc": "2026-12-12T08:15:55+00:00",
+  "ultimo_successo_utc": "2026-12-14T05:08:32+00:00",
+  "precedente_successo_utc": "2026-12-13T13:35:54+00:00",
   "statistiche": {
     "catalogo_sorgente": 2376,
     "modalita": "CATALOGO_EMA_COMPLETO",
@@ -17,7 +17,7 @@
     "ema": {
       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
       "bytes": 6855570,
-      "sha256": "db1721dfe43f791f7d13371a4d383e2f9a6378872813537336416b017c3fe387"
+      "sha256": "a75976ea29acaa1603e3fcfff597a4e85b6f03f4310672d9539df0e0fbb8e5ed"
     }
   },
   "nota": "Controllo della fonte completato, non certificazione di stato regolatorio corrente"
