@@ -1,5 +1,8 @@
 streamlit>=1.40,<2
 lotus-ai==1.2.4
+# LOTUS richiede NumPy <2; PyArrow 26 richiede NumPy >=2 e fallisce all'import.
+# Manteniamo PyArrow compatibile con Python 3.12 e NumPy 1.x.
+pyarrow==23.0.1
 litellm>=1.70
 sqlglot>=25
 streamlit-pdf-viewer==0.0.30
