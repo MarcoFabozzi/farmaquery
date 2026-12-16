@@ -1,8 +1,8 @@
 {
   "fonte": "ema",
   "esito": "OK",
-  "ultimo_successo_utc": "2026-12-15T16:52:02+00:00",
-  "precedente_successo_utc": "2026-12-14T05:08:32+00:00",
+  "ultimo_successo_utc": "2026-12-16T08:05:30+00:00",
+  "precedente_successo_utc": "2026-12-15T16:52:02+00:00",
   "statistiche": {
     "catalogo_sorgente": 2376,
     "modalita": "CATALOGO_EMA_COMPLETO",
@@ -10,14 +10,14 @@
     "nuovi_medicinali": 0,
     "denominazioni_aggiornate": 0,
     "medicinali_archiviati": 2376,
-    "versioni_ema_osservate": 2611,
+    "versioni_ema_osservate": 2644,
     "nota": "Versioni osservate nel dataset, non eventi normativi o date di prima autorizzazione"
   },
   "fonti": {
     "ema": {
       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json",
-      "bytes": 6856615,
-      "sha256": "4269dbe764d0c7487ab661de730af208e29e9553d6c8e1f76152aaa94f855db8"
+      "bytes": 6858407,
+      "sha256": "ff46216e3e3e6d5e2421ea99d5b2536c42d39efbb413670ea65381a1f6bc6870"
     }
   },
   "nota": "Controllo della fonte completato, non certificazione di stato regolatorio corrente"
