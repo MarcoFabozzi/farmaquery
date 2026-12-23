@@ -1,8 +1,8 @@
 {
   "fonte": "aifa_ah",
   "esito": "OK",
-  "ultimo_successo_utc": "2026-12-22T09:32:20+00:00",
-  "precedente_successo_utc": "2026-12-21T09:41:21+00:00",
+  "ultimo_successo_utc": "2026-12-23T10:53:27+00:00",
+  "precedente_successo_utc": "2026-12-22T09:32:20+00:00",
   "statistiche": {
     "data_riferimento_ah": "2026-07-31",
     "a_file": 10767,
@@ -15,7 +15,7 @@
       "data_riferimento": "2026-07-31"
     },
     "metodo_scoperta": "pagina_aifa",
-    "ultima_scoperta_indice_utc": "2026-12-22T09:32:17+00:00"
+    "ultima_scoperta_indice_utc": "2026-12-23T10:53:23+00:00"
   },
   "fonti": {
     "aifa_a": {
