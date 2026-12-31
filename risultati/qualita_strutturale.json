@@ -1,5 +1,5 @@
 {
-  "generato_utc": "2026-12-30T15:02:55+00:00",
+  "generato_utc": "2026-12-31T15:15:11+00:00",
   "stato": "OK",
   "controlli_bloccanti": [],
   "avvertenze": [
@@ -9,7 +9,7 @@
   "metriche": {
     "errori_foreign_key": 0,
     "conteggi": {
-      "acquisizioni": 85,
+      "acquisizioni": 86,
       "aifa_confezioni": 10641,
       "classi_snapshot": 4374,
       "cnn_elenco_storico": 1881,
@@ -47,7 +47,7 @@
   "fonti": {
     "ema": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-30T09:32:10+00:00"
+      "ultima_acquisizione_utc": "2026-12-31T06:48:34+00:00"
     },
     "aifa_anagrafica": {
       "stato": "OK",
@@ -55,15 +55,15 @@
     },
     "aifa_ah": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-29T21:33:04+00:00"
+      "ultima_acquisizione_utc": "2026-12-30T18:01:16+00:00"
     },
     "aifa_cnn": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-30T09:55:17+00:00"
+      "ultima_acquisizione_utc": "2026-12-31T07:25:58+00:00"
     },
     "gazzetta": {
       "stato": "OK",
-      "ultima_acquisizione_utc": "2026-12-30T09:53:33+00:00"
+      "ultima_acquisizione_utc": "2026-12-31T07:20:52+00:00"
     }
   },
   "nota": "Solo qualita strutturale e provenienza locale: non verifica la classe vigente."
